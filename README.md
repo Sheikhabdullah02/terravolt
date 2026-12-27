@@ -1,4 +1,4 @@
-# Terravolt
+# Terravolt: an energy meter and a smart irrigation system
 
 Two small devices that cut waste at home: a meter that shows what your electricity costs, and a watering system that only runs when the soil is dry.
 
