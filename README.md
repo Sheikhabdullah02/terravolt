@@ -48,4 +48,4 @@ This feeds in simulated mains signals and soil readings, including a sensor that
 
 ## Status
 
-In progress. The calculations and pump logic pass these tests, but this version hasn't been compiled for the boards or measured on real hardware yet.
+The calculations and the pump logic pass these tests. The watering sketch also compiles for the Arduino Uno and fills about a tenth of its memory. The meter sketch has not been compiled for the ESP32, and neither device has been measured on real hardware.
