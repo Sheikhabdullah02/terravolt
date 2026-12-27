@@ -13,6 +13,8 @@ The meter on its board. [Watch it start up and take readings](energy-meter/meter
 | Output | 16x2 display and serial log | Relay and water pump |
 | Code | [`energy-meter/`](energy-meter/) | [`irrigation/`](irrigation/) |
 
+Read the [case study](https://sheikhabdullah-dev.github.io/work/terravolt/).
+
 ## Energy meter
 
 Mains voltage rises and falls 50 times a second, so one sensor reading says very little. The meter samples both sensors for a full second, then works out the true voltage, current, power and power factor. It adds up energy as the load changes and shows the cost.
@@ -50,7 +52,7 @@ g++ -std=c++17 test_firmware.cpp -o test_firmware && ./test_firmware
 
 This feeds in simulated mains signals and soil readings, including a sensor that falls out.
 
-## Status
+## Status and limits
 
 - **Calculations and pump logic:** pass the tests above.
 - **Energy meter:** built and running, as the video shows. The video uses an earlier version of the sketch, with a different screen layout. Its readings jump (102 V, then 189 V), so it still needs calibrating against a multimeter.
