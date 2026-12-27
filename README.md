@@ -2,6 +2,10 @@
 
 Two small devices that cut waste at home: a meter that shows what your electricity costs, and a watering system that only runs when the soil is dry.
 
+[![The energy meter running, showing 189 V and 1.14 A](energy-meter/meter-running.jpg)](energy-meter/meter-running.mp4)
+
+The meter on its board. [Watch it start up and take readings](energy-meter/meter-running.mp4) (25 seconds).
+
 | | Energy meter | Irrigation |
 |---|---|---|
 | Board | ESP32 | Arduino Uno |
@@ -48,4 +52,7 @@ This feeds in simulated mains signals and soil readings, including a sensor that
 
 ## Status
 
-The calculations and the pump logic pass these tests. The watering sketch also compiles for the Arduino Uno and fills about a tenth of its memory. The meter sketch has not been compiled for the ESP32, and neither device has been measured on real hardware.
+- **Calculations and pump logic:** pass the tests above.
+- **Energy meter:** built and running, as the video shows. The video uses an earlier version of the sketch, with a different screen layout. Its readings jump (102 V, then 189 V), so it still needs calibrating against a multimeter.
+- **Current meter sketch:** not yet compiled for the ESP32 or run on the board.
+- **Watering sketch:** compiles for the Arduino Uno and fills about a tenth of its memory. Not yet tried on hardware.
