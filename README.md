@@ -17,7 +17,11 @@ Read the [case study](https://sheikhabdullah-dev.github.io/work/terravolt/).
 
 ## Energy meter
 
+Students built this meter under my supervision.
+
 Mains voltage rises and falls 50 times a second, so one sensor reading says very little. The meter samples both sensors for a full second, then works out the true voltage, current, power and power factor. It adds up energy as the load changes and shows the cost.
+
+The finished meter also had a phone app, made with Blynk. It showed the readings, sent alerts and could switch a load off from a distance. The app and switch-off code are not in this repository.
 
 > **Mains voltage can kill.** Have the wiring done or checked by a qualified person.
 
@@ -55,6 +59,6 @@ This feeds in simulated mains signals and soil readings, including a sensor that
 ## Status and limits
 
 - **Calculations and pump logic:** pass the tests above.
-- **Energy meter:** built and running, as the video shows. The video uses an earlier version of the sketch, with a different screen layout. Its readings jump (102 V, then 189 V), so it still needs calibrating against a multimeter.
+- **Energy meter:** built by students under my supervision, and running, as the video shows. The video uses an earlier version of the sketch, with a different screen layout. Its readings jump (102 V, then 189 V), so it still needs calibrating against a multimeter.
 - **Current meter sketch:** not yet compiled for the ESP32 or run on the board.
 - **Watering sketch:** compiles for the Arduino Uno and fills about a tenth of its memory. Not yet tried on hardware.
